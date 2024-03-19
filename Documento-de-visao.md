@@ -1,4 +1,5 @@
-# # 1 Introdução
+# 1 Introdução
+
 ## 1.1 Proposito
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
 ## ### 1.2 Escopo
@@ -15,5 +16,15 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 ## 2.2 Instrução do problema
 |O problema seria|Problema|
 -----------------|--------|
-## 2.3 Instrução de posição do produto
+|que afeta| 	a diretoria, professores, alunos e responsáveis|
+|cujo impacto| é 	evasão escolar, falta de controle dos responsáveis e da direção|
+|e uma boa solução seria| 	um controle informatizado da vida acadêmica dos alunos com maior integração dos responsáveis.|
 
+## 2.3 Instrução de posição do produto 
+|Para| 	o corpo docente e responsáveis|
+|----|-------------------------------|
+que| 	|necessitam de uma ferramenta para o controle da vida acadêmica dos alunos|
+|o(a)| 	|Escola X é uma aplicação web|
+|que| 	|faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção|
+|diferente do| 	|método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos|
+|nosso produto| 	|é um alternativa gratuita e funcional para o problema existente.|
