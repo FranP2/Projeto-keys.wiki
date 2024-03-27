@@ -36,8 +36,8 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |Nome| Descrição|Responsabilidade|
 |----|----------|----------------|
 |Equipe de desenvolvimento| Estudantes do INSTITUTO FEDERAL DE EDUCAÇÃO  CIENÇIA E TECNOLOGIA DO PIAUI,CAMPUS ANGICAL-PI.|Desenvolver e Implementar o software.|
-|Equipe de Gestão de Projeto|	Estudantes da Universidade de Brasília da disciplina de GPP.|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
-|Servidores|Centro de Ensino Médio 01 do Gama.|Disponibilizar informações sobre os alunos .|
+|Equipe de Gestão de Projeto|	Estudantes do curso Tecnico em Informatica,campus Angical do piaui|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
+|Servidores e Alunos|.|? .|
 
 ## 3.2 Principais necessidades da parte interessada
 
