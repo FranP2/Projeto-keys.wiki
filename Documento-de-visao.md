@@ -43,4 +43,4 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 |Necessidade| 	Prioridade| 	Interesses| 	Solução atual| Solução proposta|
 |-----------|-------------|---------------|------------------|------------------|
-|Gerir a vida acadêmica dos alunos.| 	|Alta| 	|Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas. |Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos. 	|Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.|
+|Gerir a vida acadêmica dos alunos.|Alta|Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas. |Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos. 	|Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.|
