@@ -48,6 +48,18 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
-O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões.
-
+Centralização e Acessibilidade:
+Imagine um lugar onde todas as suas chaves estão organizadas e acessíveis com facilidade. Nosso software oferece um painel centralizado para gerenciar todas as chaves, permitindo que você atribua permissões de acesso de forma granular.
+Se você é um administrador de propriedades, poderá controlar o acesso às chaves dos apartamentos, edifícios ou instalações com eficiência.
+Segurança de Alto Nível:A segurança é nossa prioridade. Utilizamos dispositivos virtuais ou de hardware compatíveis com o certificado FIPS 140-2 para criar, fornecer e reter chaves de criptografia.
+Se você lida com chaves criptográficas para proteger dados sensíveis, nosso software garante a integridade e confidencialidade dessas informações.
+Economia de Custos e Simplificação:
+Adeus à terceirização de vários fornecedores! Com nosso software, você economiza tempo e recursos.
+Gerencie todas as suas chaves em um único local, reduzindo custos operacionais e simplificando processos.
+Flexibilidade e Escalabilidade:
+Nosso software é adaptável a diferentes cenários. Seja para um pequeno escritório ou uma grande empresa, ele se ajusta às suas necessidades.
+À medida que sua organização cresce, nosso software acompanha você, garantindo escalabilidade contínua.
+Suporte Técnico e Atualizações:
+Estamos aqui para ajudar! Oferecemos suporte técnico especializado para resolver qualquer problema. Mantemos nosso software atualizado com as últimas melhorias e correções para garantir a melhor experiência possível.
+Em resumo, nosso Software de Controle de Chaves é a chave para uma gestão eficiente, segura e simplificada. Explore 
 
