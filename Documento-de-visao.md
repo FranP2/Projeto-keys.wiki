@@ -25,12 +25,11 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 ## 2.3 Instrução de posição do produto 
 |Para| 	o corpo docente e responsáveis|
 |----|--------------------------------|
-|que|necessitam de uma ferramenta para o controle da vida acadêmica dos alunos
-|o(a)| Escola X é uma aplicação web
-|que| faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção
-|diferente do| método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos
-|nosso produto| é um alternativa gratuita e funcional para o problema existente.|
-
+|que|necessitam de uma ferramenta para o controle das entregas e posse das chaves|
+|o(a)| Projeto Keys é uma aplicação web|
+|que| identifica o servidor e/ou aluno de posse da chave e o momento(data e hora) de entrega e devolução.
+|diferente do|método atual e manual
+|nosso produto| é uma alternativa segura e eficiente para o controle de entrega/posse das chaves.
 # 3 Descrições da parte interessada
 ## 3.1 Resumo da parte interessada
 |Nome| Descrição|Responsabilidade|
