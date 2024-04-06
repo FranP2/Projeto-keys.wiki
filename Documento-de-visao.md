@@ -5,21 +5,45 @@ Este documento define as características do sistema de controle de chaves da Es
 O propósito deste documento é fornecer uma base sólida para o desenvolvimento e implementação do sistema de controle de chaves da Escola X, garantindo que as necessidades, dos servidores e dos alunos sejam atendidas de forma eficiente e segura.
 
 ## 1.2 Escopo
-O sistema visa melhorar a organização e segurança das chaves, evitando atrasos em aulas, problemas de limpeza nos ambientes, perda de chaves e trocas de fechaduras.
+**escopo inicial que pode ser ajustado conforme as necessidade do projeto.**
+
+**1.Cadastro de Usuários:** Cadastro de alunos, professores, terceirizados e técnicos administrativos responsáveis pelas chaves.
+**2.Cadastro de Chaves:** Registro das chaves disponíveis, incluindo número de identificação e local de uso.
+**3.Empréstimo de Chaves:** Funcionalidade para emprestar chaves aos usuários autorizados, registrando data e hora do empréstimo.
+**4.Devolução de Chaves:** Registro da devolução das chaves emprestadas, com data e hora correspondentes.
+**5.Alertas de Atraso:* Notificação automática em caso de atraso na devolução das chaves.
+**6.Histórico de Movimentação:** Registro de todas as movimentações de chaves, incluindo empréstimos e devoluções, com data, hora e usuário responsável.
+**7.Relatórios e Estatísticas:** Geração de relatórios e estatísticas sobre o uso das chaves, como frequência de empréstimos por usuário ou por local.
+**8.Controle de Acesso:** Restrição de acesso ao sistema por meio de login e senha, com diferentes níveis de permissão para usuários.
+**9.Integração com Sistemas de Controle de Acesso:** Possibilidade de integração com sistemas de controle de acesso físico, como catracas ou fechaduras eletrônicas.
+**10.Backup e Segurança:** Garantia da segurança dos dados, com backups periódicos e medidas para proteção contra acessos não autorizados.
 
 ## 1.3 Visão geral
 O sistema "Escola X Chaves" será uma aplicação web que permitirá o cadastro, controle e monitoramento das chaves utilizadas pelos servidores e alunos da Escola X. Ele substituirá o sistema atual, oferecendo maior confiabilidade e eficiência no gerenciamento das chaves.
 
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
- A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades das coordenadas. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados.
+**1.Mercado em Crescimento:** Com o aumento da preocupação com segurança e organização em instituições de ensino e empresas, há uma demanda crescente por soluções de controle de chaves.
+
+**2.Necessidade de Organização:** Muitas instituições enfrentam problemas de perda de chaves, atrasos nas aulas e dificuldade de manutenção da limpeza devido à falta de controle eficiente.
+
+**3.Redução de Custos:** O software pode ajudar a reduzir custos com troca de fechaduras, cópias de chaves e manutenção, proporcionando economia a longo prazo.
+
+**4.Facilidade de Uso:** Uma solução fácil de usar e eficiente pode atrair clientes em potencial que buscam uma maneira simples de gerenciar suas chaves.
+
+**5.Diferenciação no Mercado:** Oferecer um sistema de controle de chaves integrado e eficaz pode ser um diferencial competitivo em relação a concorrentes que ainda utilizam métodos manuais.
+
+**6.Possibilidade de Customização:** Oferecer opções de personalização do software de acordo com as necessidades específicas de cada cliente pode ampliar o mercado-alvo.
+
+**7.Potencial de Expansão:** Além de instituições de ensino, o software pode ser aplicado em empresas, condomínios, hospitais e outros locais que necessitam de controle de acesso e segurança.
 
 ## 2.2 Instrução do problema
 |O problema seria|Problema|
 -----------------|--------|
-|que afeta| 	servidores e alunos|
-|cujo impacto é| 	atrasar aula, não ter limpeza dos ambientes, não saber com quem está a chave e trocas de fechadura|
-|e uma boa solução seria| 	uma aplição web para o cadastro das entregas e posse das chaves.|
+|que afeta| 	O problema afeta diretamente a organização e segurança das instituições, resultando em atrasos nas atividades, dificuldades na manutenção dos ambientes, perdas de chaves e custos adicionais com trocas de fechaduras. Esses problemas impactam servidores e alunos, comprometendo o ambiente de aprendizado e trabalho.|
+|cujo impacto é| 	O impacto desses problemas é significativo, pois atrasos nas aulas prejudicam o andamento do cronograma acadêmico e o desempenho dos alunos, a falta de limpeza nos ambientes compromete a saúde e o bem-estar dos usuários, a perda de chaves gera transtornos operacionais e a necessidade de troca frequente de fechaduras resulta em custos adicionais.|
+|e uma boa solução seria| Uma solução eficaz para esses problemas é a implementação de um sistema de controle de chaves baseado em uma aplicação web. Esse sistema permitiria o cadastro e gerenciamento centralizado de todas as chaves, o registro de empréstimos e devoluções, a geração de relatórios e estatísticas, além da integração com sistemas de controle de acesso físico, proporcionando maior segurança e organização para a instituição.
+.|
 
 ## 2.3 Instrução de posição do produto 
 |Para| 	o corpo docente e responsáveis|
@@ -41,13 +65,33 @@ O sistema "Escola X Chaves" será uma aplicação web que permitirá o cadastro,
 
 |Necessidade| 	Prioridade| 	Interesses| 	Solução atual| Solução proposta|
 |-----------|-------------|---------------|------------------|------------------|
-|SERVIDORES|Identificar a posse da chave,Transferir posse de chaves,Autorizar entrega de chaves ,Validar autorização.|Manter o controle diario das chaves e laboratorio seguros. |Método aplicação web. 	|Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.|
-|ALUNOS|Identificar a posse da chave,Solicitar Autorização, Transferir posse de chaves (ALUNOS AUTORIZADOS)|Informar os responsáveis sobre entrada/saída e vida acadêmica dos alunos |Os responsáveis recebem um SMS sobre a entrada dos alunos, mas não possuem uma forma digital de acessar o histórico do alunos. |Os responsáveis receberão um SMS informando a entrada e saída do aluno, além de uma plataforma web para acessar o histórico escolar do estudante.|
-
+|Identificar a posse da chave|Alta| Manter o controle e a segurança das chaves, evitando perdas e problemas de acesso.
+|Transferir posse de chaves|...|Facilitar a gestão das chaves em casos de troca de responsáveis ou empréstimos temporários.
+|Autorizar entrega de chaves|Alta|Evitar que chaves sejam entregues sem autorização, garantindo a segurança do ambiente|
+Validar autorização |Alta| Evitar entrega indevida de chaves|Manter o controle diario das chaves e laboratorio seguros. |Método aplicação web. 	|Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.|
+|Solicitar Autorização|....|Facilitar o processo de solicitação de chaves, evitando desperdício de tempo.
+|transferir posse de chaves (ALUNOS AUTORIZADOS)|Alta|Facilitar o acesso dos alunos às chaves necessárias para suas atividades.|
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
-Centralização e Acessibilidade: Todas as chaves estarão organizadas e acessíveis em um painel centralizado, permitindo atribuir permissões de acesso de forma granular.
-Segurança de Alto Nível: Utilização de dispositivos virtuais ou de hardware compatíveis .
-Economia de Custos e Simplificação: Gerencie todas as chaves em um único local, reduzindo custos operacionais e simplificando processos.
-Flexibilidade e Escalabilidade: Adaptável a diferentes cenários, garantindo escalabilidade contínua.Suporte Técnico e Atualizações: Oferecimento de suporte técnico especializado e atualizações regulares.
+**Principais Funcionalidades**
 
+**Cadastro de Chaves:** Permite o registro detalhado de todas as chaves disponíveis, incluindo número de identificação, local de uso e disponibilidade.
+Empréstimo e Devolução de Chaves: Facilita o processo de empréstimo e devolução de chaves, registrando data, hora e usuário responsável.
+
+**Alertas e Notificações:** Envia alertas automáticos em caso de atraso na devolução das chaves, auxiliando na prevenção de perdas ou uso indevido.
+
+**Relatórios e Estatísticas:** Gera relatórios e estatísticas sobre o uso das chaves, permitindo uma análise detalhada do fluxo de empréstimos e devoluções
+.
+**Integração com Sistemas de Controle de Acesso:** Possibilita a integração com sistemas de controle de acesso físico, facilitando a gestão global da segurança.
+
+**Benefícios:**
+
+**Maior Segurança:** Garante o controle eficiente do acesso às chaves, reduzindo o risco de perdas e uso indevido.
+
+**Melhoria na Organização:** Facilita a gestão das chaves, evitando atrasos nas atividades e problemas de limpeza nos ambientes.
+
+**Redução de Custos:** Minimiza os custos com trocas de fechaduras e cópias de chaves, proporcionando economia a longo prazo.
+
+**Facilidade de Uso:** Oferece uma interface intuitiva e amigável, tornando o processo de gerenciamento das chaves simples e eficiente.
+
+**Customização:** Permite a customização de acordo com as necessidades específicas de cada instituição, adaptando-se a diferentes ambientes e fluxos de trabalho.
