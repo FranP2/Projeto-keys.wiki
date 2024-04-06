@@ -65,12 +65,12 @@ O sistema "Escola X Chaves" será uma aplicação web que permitirá o cadastro,
 
 |Necessidade| 	Prioridade| 	Interesses| 	Solução atual| Solução proposta|
 |-----------|-------------|---------------|------------------|------------------|
-|Identificar a posse da chave|Alta| Manter o controle e a segurança das chaves, evitando perdas e problemas de acesso.
-|Transferir posse de chaves|...|Facilitar a gestão das chaves em casos de troca de responsáveis ou empréstimos temporários.
-|Autorizar entrega de chaves|Alta|Evitar que chaves sejam entregues sem autorização, garantindo a segurança do ambiente|
-Validar autorização |Alta| Evitar entrega indevida de chaves|Manter o controle diario das chaves e laboratorio seguros. |Método aplicação web. 	|Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.|
-|Solicitar Autorização|....|Facilitar o processo de solicitação de chaves, evitando desperdício de tempo.
-|transferir posse de chaves (ALUNOS AUTORIZADOS)|Alta|Facilitar o acesso dos alunos às chaves necessárias para suas atividades.|
+|Identificar a posse da chave|Alta| Manter o controle e a segurança das chaves, evitando perdas e problemas de acesso.|Atualmente, a identificação é feita manualmente, possivelmente através de planilhas ou registros em papel.| A proposta de solução é utilizar um sistema informatizado que registre a posse das chaves por meio de identificação única dos usuários, como número de matrícula ou crachá, associado à chave em questão.
+|Transferir posse de chaves|...|Facilitar a gestão das chaves em casos de troca de responsáveis ou empréstimos temporários.| A transferência é realizada manualmente, possivelmente com assinaturas em papel.|A proposta é implementar um sistema que permita a transferência eletrônica da posse das chaves, com registro do motivo e dos usuários envolvidos.
+|Autorizar entrega de chaves|Alta|Evitar que chaves sejam entregues sem autorização, garantindo a segurança do ambiente| Atualmente, a autorização pode ser verbal ou por escrito.| A proposta é utilizar um sistema que exija a autorização eletrônica, por meio de um aplicativo ou plataforma web, garantindo um registro seguro e rastreável das autorizações.
+|Validar autorização |Alta| Evitar entrega indevida de chaves|A validação é realizada manualmente, verificando a assinatura ou autorização por escrito. | A proposta é utilizar um sistema que valide eletronicamente a autorização, verificando se a pessoa que solicita a chave está autorizada a recebê-la.
+|Solicitar Autorização|....|Facilitar o processo de solicitação de chaves, evitando desperdício de tempo.|Atualmente, a solicitação pode ser feita pessoalmente ou por e-mail.|A proposta é implementar um sistema que permita a solicitação eletrônica, com registro da solicitação e notificação para a pessoa responsável pela autorização.
+|transferir posse de chaves (ALUNOS AUTORIZADOS)|Alta|Facilitar o acesso dos alunos às chaves necessárias para suas atividades.|A transferência é feita manualmente, possivelmente com registro em papel.|A proposta é utilizar um sistema que permita a transferência eletrônica da posse das chaves para alunos autorizados, com registro da transação e notificação para a pessoa responsável.|
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
 **Principais Funcionalidades**
