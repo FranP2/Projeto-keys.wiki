@@ -42,8 +42,7 @@ O sistema "Escola X Chaves" será uma aplicação web que permitirá o cadastro,
 -----------------|--------|
 |que afeta| 	O problema afeta diretamente a organização e segurança das instituições, resultando em atrasos nas atividades, dificuldades na manutenção dos ambientes, perdas de chaves e custos adicionais com trocas de fechaduras. Esses problemas impactam servidores e alunos, comprometendo o ambiente de aprendizado e trabalho.|
 |cujo impacto é| 	O impacto desses problemas é significativo, pois atrasos nas aulas prejudicam o andamento do cronograma acadêmico e o desempenho dos alunos, a falta de limpeza nos ambientes compromete a saúde e o bem-estar dos usuários, a perda de chaves gera transtornos operacionais e a necessidade de troca frequente de fechaduras resulta em custos adicionais.|
-|e uma boa solução seria| Uma solução eficaz para esses problemas é a implementação de um sistema de controle de chaves baseado em uma aplicação web. Esse sistema permitiria o cadastro e gerenciamento centralizado de todas as chaves, o registro de empréstimos e devoluções, a geração de relatórios e estatísticas, além da integração com sistemas de controle de acesso físico, proporcionando maior segurança e organização para a instituição.
-.|
+|e uma boa solução seria| Uma solução eficaz para esses problemas é a implementação de um sistema de controle de chaves baseado em uma aplicação web. Esse sistema permitiria o cadastro e gerenciamento centralizado de todas as chaves, o registro de empréstimos e devoluções, a geração de relatórios e estatísticas, além da integração com sistemas de controle de acesso físico, proporcionando maior segurança e organização para a instituição.|
 
 ## 2.3 Instrução de posição do produto 
 |Para| 	o corpo docente e responsáveis|
