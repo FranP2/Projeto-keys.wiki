@@ -1,13 +1,9 @@
 # Histórias de Usuário
 |Identificador|História|Pontuação|
 |------------|-------|---------|
-|US01|Eu como diretor desejo manter turmas para organizar os alunos devidamente em suas turmas.|
-|US02|Eu como diretor desejo manter disciplinas para gerenciar as disciplinas que são ofertadas.|
-|US03|Eu como funcionário da escola desejo consultar alunos para visualizar seus dados.|
-|US04|Eu como diretor desejo manter os professores para melhor administração dos alunos.|
-|US05|Eu como aluno desejo visualizar o meu boletim a fim de acompanhar meu rendimento acadêmico.|
-|US06|Eu como responsável desejo visualizar o(s) boletim(ns) do(s) aluno(s) na qual sou responsável.|
-|US07|Eu como secretário desejo poder visualizar os boletins dos alunos para verificar se as informações estão corretas.|
-|US08|Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos.|
-|US09|Eu como professor desejo visualizar as notas dos alunos dos quais leciono.|
- 
+|Servidores|Autorização de Chave: Servidores (como professores, secretários e bibliotecários) podem ter a posse de chaves para salas de aula, armários, bibliotecas etc. Eles também podem autorizar a entrega de chaves a outros servidores ou alunos.|
+|Servidores|Autorização Temporária: Professores podem gerar autorizações temporárias para alunos ou outros servidores, por exemplo, para acesso a laboratórios ou materiais específicos.|
+|Vigilantes|Controle de Acesso: Vigilantes são responsáveis por controlar o acesso a áreas específicas da escola. Eles podem receber chaves para portões, entradas ou áreas restritas.|
+|Vigilantes|Monitoramento: Os vigilantes devem monitorar o uso das chaves e garantir que apenas pessoas autorizadas tenham acesso.|
+|Usuários|Autorização de Chave: Usuários (como alunos, professores e funcionários) podem receber chaves para armários pessoais, acesso a laboratórios ou espaços específicos. Essa autorização é concedida por professores ou funcionários da escola.|
+|Usuários|Restrições de Horário: Os usuários podem ter restrições de horário para posse de chaves, como acesso apenas durante o período escolar.|
