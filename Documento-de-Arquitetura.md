@@ -22,10 +22,10 @@ Vigilante | Perfil responsável por gerenciar posse das chaves.
 # 2.2 Descrições de Casos de Uso
 Caso de Uso |Descrição
 -----------|---------
-|Autorizar a posse da chaves|Autorizar uma solicitação em posse das chaves.
-|Solicitar autorização|Solicitar uma autorização para pega uma chaves .
-|Transfeir posso da chaves|Requeri uma transferencia da posso da chaves.
-|Cadastar posse da chave|Cadastrar data e hora da entrega de uma chave.
-|Retirar posse da chaves|Finalizar cadastro,fazer registro de retirada.
-|Consultar posse da chaves|Indetificar qual o usuari esta com a posse da chaves.
-|Manter posse da chaves |Cadastrar,remove e atualizar.|
+|Autorizar a posse da chaves| Conceder permissão para que alguém tenha as chaves..
+|Solicitar autorização|Pedir autorização para pegar as chaves..
+|Transferir posse da chave|Requisitar a mudança de posse das chaves.
+|Cadastrar posse da chave|Anotar a data e hora em que uma chave foi entregue..
+|Retirar posse da chaves| Finalizar o cadastro e registrar a retirada..
+|Consultar posse da chaves| Identificar o usuário que está com a posse das chaves.
+|Manter posse da chaves | Incluir, remover ou atualizar informações sobre a posse das chaves.|
