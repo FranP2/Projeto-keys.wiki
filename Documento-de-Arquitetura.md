@@ -8,7 +8,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 ## 2. Visão dos Casos de Uso
 
-![NIVIA drawio](https://github.com/FranP2/Projeto-keys/assets/155793272/ae9bc6e2-5cc1-4476-a014-431e140335c0)
+
+
+![fran2 drawio](https://github.com/FranP2/Projeto-keys/assets/155793272/c13b78c2-505b-454b-8318-e5678123eebc)
 
 
 # 2.1 Atores de Casos de Uso
