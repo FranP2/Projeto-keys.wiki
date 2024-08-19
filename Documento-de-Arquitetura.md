@@ -31,3 +31,11 @@ Caso de Uso |Descrição
 |Retirar posse da chaves| Finalizar o cadastro e registrar a retirada..
 |Consultar posse da chaves| Identificar o usuário que está com a posse das chaves.
 |Manter posse da chaves | Incluir, remover ou atualizar informações sobre a posse das chaves.|
+
+# 3.visão lógica
+![Diagrama sem nome drawio(3)](https://github.com/user-attachments/assets/7c0d3718-ee52-457a-8782-0d3d7f684dd1)
+
+## 3.1 Classe
+## 3.2 Colobração entre Classes
+* O objetivo deste tópico é apresentar as principais colobração entre as classes para executar suas funções dentro  do sistema.
+## 3.2.1 Cartão CRC
