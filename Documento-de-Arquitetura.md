@@ -39,3 +39,5 @@ Caso de Uso |Descrição
 ## 3.2 Colobração entre Classes
 * O objetivo deste tópico é apresentar as principais colobração entre as classes para executar suas funções dentro  do sistema.
 ## 3.2.1 Cartão CRC
+![Captura de tela de 2024-08-20 16-10-13](https://github.com/user-attachments/assets/ca19aa71-b3e4-4752-a610-a8dbd473d26e)
+
