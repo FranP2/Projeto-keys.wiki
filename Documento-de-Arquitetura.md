@@ -41,3 +41,17 @@ Caso de Uso |Descrição
 ## 3.2.1 Cartão CRC
 ![Captura de tela de 2024-08-20 16-10-13](https://github.com/user-attachments/assets/ca19aa71-b3e4-4752-a610-a8dbd473d26e)
 
+### 3.2.2 LOGÍCA DAS RESPONSABILIDADES
+**Classe**:Possse
+**Responsabilidade**:cadastrar()- Cadastrar a posse de uma chave para o usuário.
+- verificar se o usuário (matrícula)existe.
+- Criar objeto usuário .
+- verificar se a chave (código)existe.
+- criar um objeto chave.
+- verificar se a chave está disponível.
+- verificar se o usuário tem autorização.
+- Add data de entrega da chave.
+- mudar a chave para indisponível.
+
+
+
