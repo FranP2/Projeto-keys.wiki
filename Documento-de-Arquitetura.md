@@ -54,4 +54,9 @@ Caso de Uso |Descrição
 - mudar a chave para indisponível.
 
 
-
+**Responsabilidade**:devolver()- retirar a posse da chave de um  usuário.
+- pesquisar a posse da chave.
+- data e hora da devolução da chave.
+- mudar a status da posse da chave para disponivel
+- pesquisar quem autorizou a posse da chave.
+- se a chave existe.
