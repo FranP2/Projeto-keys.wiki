@@ -74,6 +74,7 @@ Caso de Uso |Descrição
 - verificar todas as posse em aberto.
 - compara a data atual com o  limite de devolução
 - notificar os usuários das posses que estão proximas ou que ultrapassaram o limite.
+
 **Responsabilidade**:transferir()- transferir a posse da chave para um  usuário para outro usuário.
 - certificar-se de que a chave esta sob posse de um usuário.
 - garantir a transferencia  posse da chave para o usuário.
