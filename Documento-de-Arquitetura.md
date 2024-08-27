@@ -52,7 +52,7 @@ Caso de Uso |Descrição
 - verificar se o usuário tem autorização.
 - Add data de entrega da chave.
 - mudar a chave para indisponível.
-
+- validar o usuário com senha.
 
 **Responsabilidade**:devolver()- retirar a posse da chave de um  usuário.
 - pesquisar a posse da chave.
@@ -60,3 +60,23 @@ Caso de Uso |Descrição
 - mudar a status da posse da chave para disponivel
 - pesquisar quem autorizou a posse da chave.
 - se a chave existe.
+
+**Responsabilidade**:pesquisar()- pesquisar a posse da chave.
+- verifica se existe uma posse registrada com essa chave
+- recebe a instância da chave.
+- retorna a posse correspondente ou nulo se nao encontrar
+
+**Responsabilidade**:emAberto()- verificar se esta em aberto a posse da chave 
+- procura por posse que nao tem  uma data de devolução registrada.
+- retornar uma lista com todos as posses em aberto.
+
+**Responsabilidade**:notificar()- notificar a posse da chave .
+- verificar todas as posse em aberto.
+- compara a data atual com o  limite de devolução
+- notificar os usuários das posses que estão proximas ou que ultrapassaram o limite.
+**Responsabilidade**:transferir()- transferir a posse da chave para um  usuário para outro usuário.
+- certificar-se de que a chave esta sob posse de um usuário.
+- garantir a transferencia  posse da chave para o usuário.
+- alterar  a posse  da chave para o novo usuário.
+- informar  o novo usuário sobre  a posse da chave, e informar o usuário anterior sobre a transferencia se necessario.
+
