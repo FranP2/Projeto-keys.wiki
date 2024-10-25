@@ -4,4 +4,4 @@ O projeto  é um running example das disciplina de análise  e prjeto de sistema
 # Equipe
 |nome| Responsabilidade |E-mail| GitHub|
 |-----|---------------|------|------|
-|Franciane|???|caang.2023119minf0024@aluno.ifpi.edu.br|FranP2
+|Franciane,Fernanda,Nivia,Sthefanny,Kaue|???|caang.2023119minf0024@aluno.ifpi.edu.br|FranP2
